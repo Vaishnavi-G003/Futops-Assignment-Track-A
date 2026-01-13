@@ -1,4 +1,4 @@
-rack A – Customer Churn Prediction
+Track A – Customer Churn Prediction
 
 Customer churn is a critical challenge for subscription-based businesses, and predicting churn in advance helps organizations take proactive retention measures. This project focuses on building a supervised machine learning model to predict whether a customer is likely to churn using structured customer data. The dataset was analyzed to understand its schema, feature types, and class imbalance, followed by data cleaning steps such as handling missing values and treating outliers using the IQR method.
 
